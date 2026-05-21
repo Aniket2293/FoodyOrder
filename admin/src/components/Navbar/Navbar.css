@@ -1,0 +1,14 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 4px;
+}
+.logo {
+  width: 120px;
+  margin-left: 40px;
+}
+
+.navbar .profile {
+  width: 40px;
+}

@@ -1,0 +1,133 @@
+.footer {
+  color: rgb(241, 234, 234);
+  background-color: #323232;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 8vw;
+  padding-top: 70px;
+  margin-top: 100px;
+}
+
+/* GRID LAYOUT */
+.footer-content {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 80px;
+}
+
+/* IMAGE */
+.footer-content-left img {
+  height: auto;
+  width: 40%;
+}
+
+/* COMMON COLUMN STYLE */
+.footer-content-left,
+.footer-content-right,
+.footer-content-center {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+/* LIST STYLE */
+.footer-content-left li,
+.footer-content-right li,
+.footer-content-center li {
+  list-style: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+/* HEADINGS */
+.footer-content-right h2,
+.footer-content-center h2 {
+  color: rgb(180, 172, 172);
+}
+
+/* SOCIAL ICONS */
+.footer-social-icons img {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+/* LINE */
+.footer hr {
+  width: 100%;
+  height: 2px;
+  margin: 20px 0;
+  background-color: grey;
+  border: none;
+}
+
+/* ========================= */
+/* 🔥 RESPONSIVE PART START */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-content-left img {
+    width: 60%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footer {
+    padding: 15px 5vw;
+    padding-top: 50px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-content-left,
+  .footer-content-right,
+  .footer-content-center {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-content-left img {
+    width: 70%;
+  }
+
+  .footer-social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 750px) {
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+}
+/* Small Mobile */
+@media (max-width: 480px) {
+  .footer-content-left img {
+    width: 80%;
+  }
+
+  .footer-social-icons img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .footer {
+    gap: 15px;
+  }
+}

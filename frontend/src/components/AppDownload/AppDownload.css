@@ -1,0 +1,51 @@
+.app-download {
+  margin: auto auto;
+  margin-top: 70px;
+  font-size: max(3vw, 15px);
+  text-align: center;
+  font-weight: 500;
+  font-style: italic;
+  background-image: url("../../assets/backgroundplatform.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+  padding: 80px;
+  color: rgb(180, 172, 172);
+  border-radius: 30px;
+  box-shadow: inset;
+  backdrop-filter: blur(2px);
+  box-shadow: 0px 10px 30px rgba(105, 103, 103, 0.4);
+}
+.app-download::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.5); /* 👈 darkness */
+  z-index: -1;
+  backdrop-filter: blur(2px);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.4);
+}
+.app-download-platforms {
+  display: flex;
+  justify-content: center;
+  gap: max(2vw, 10px);
+  margin-top: 30px;
+  font-size: clamp(16px, 4vw, 28px);
+}
+
+.app-download-platforms img {
+  width: max(30vw, 120px);
+  max-width: 150px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.app-download-platforms img:hover {
+  transform: scale(1.05);
+}

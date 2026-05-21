@@ -1,0 +1,100 @@
+.header {
+  height: 34vw;
+  min-height: 250px; /* 🔥 prevents too small on mobile */
+  margin: 30px auto;
+  background: url("../../assets/header_img2.png") no-repeat center;
+  background-size: cover; /* 🔥 FIX: no empty space */
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* 🔥 light overlay for readability */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* CONTENT */
+.header-contents {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px; /* 🔥 fixed gap (vw not needed) */
+  max-width: 50%;
+  bottom: 10%;
+  left: 6vw;
+  animation: fadeIn 1.5s ease;
+  font-style: italic;
+}
+
+/* HEADING */
+.header-contents h2 {
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  font-size: clamp(24px, 4.5vw, 48px); /* 🔥 FIX */
+}
+
+/* TEXT */
+.header-contents p {
+  color: white;
+  font-size: clamp(12px, 1vw, 16px); /* 🔥 FIX */
+}
+
+/* BUTTON */
+.header-contents button {
+  border: none;
+  color: #333;
+  font-weight: 500;
+  padding: 10px 20px; /* 🔥 fixed instead of vw */
+  background-color: white;
+  font-size: 14px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1050px) {
+  .header-contents {
+    max-width: 60%;
+  }
+}
+
+@media (max-width: 750px) {
+  .header {
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+  }
+
+  .header-contents {
+    position: static;
+    max-width: 100%;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* ✅ KEEP TEXT VISIBLE */
+  .header-contents p {
+    display: block; /* 🔥 FIX */
+    font-size: 14px;
+  }
+
+  /* ✅ FORCE SAME HEADING COLOR */
+  .header-contents h2 {
+    color: white; /* 🔥 FIX */
+  }
+
+  /* ✅ BUTTON FIX */
+  .header-contents button {
+    padding: 10px 22px;
+    cursor: pointer !important; /* 🔥 ensure cursor */
+  }
+}
